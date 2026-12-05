@@ -1,0 +1,39 @@
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+
+import { LanguageProvider } from "@/lib/i18n";
+
+const geistSans = Geist({
+  variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+  variable: "--font-geist-mono",
+  subsets: ["latin"],
+});
+
+export const metadata: Metadata = {
+  title: {
+    default: "DomoApp — Dominant Mount Value List",
+    template: "%s · DomoApp",
+  },
+  description:
+    "DomoApp shows dominant values, medians, and price ranges for Fisch mounts, extracted from 305,064 Discord messages classified by an SVM Linear model.",
+  applicationName: "DomoApp",
+  keywords: ["DomoApp", "Fisch", "mount", "value list", "SVM", "sentiment classification", "Discord"],
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
+      <body className="flex min-h-dvh flex-col">
+        <LanguageProvider>{children}</LanguageProvider>
+      </body>
+    </html>
+  );
+}

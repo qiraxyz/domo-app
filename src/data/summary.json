@@ -1,0 +1,170 @@
+{
+ "generatedAt": "2026-10-26T20:04:19",
+ "totals": {
+  "mounts": 296,
+  "messages": 305064,
+  "relevant": 53805,
+  "mentions": 38033,
+  "observations": 6330,
+  "withImage": 292,
+  "withReference": 39,
+  "dateMin": "2026-04-26 07:06:09",
+  "dateMax": "2026-09-29 23:09:03",
+  "inferenceSeconds": 43.76
+ },
+ "model": {
+  "name": "SVM Linear",
+  "features": 93258,
+  "selectedFeatures": 5000,
+  "testAccuracy": 0.9493333333333334,
+  "testF1": 0.9492813974843572,
+  "testAuc": 0.9813255165765166,
+  "cvF1": 0.9369,
+  "cvStd": 0.0041
+ },
+ "topValues": [
+  {
+   "value": "100m",
+   "count": 29
+  },
+  {
+   "value": "10m",
+   "count": 24
+  },
+  {
+   "value": "80m",
+   "count": 21
+  },
+  {
+   "value": "150m",
+   "count": 18
+  },
+  {
+   "value": "15m",
+   "count": 18
+  },
+  {
+   "value": "50m",
+   "count": 16
+  },
+  {
+   "value": "60m",
+   "count": 13
+  },
+  {
+   "value": "70m",
+   "count": 12
+  }
+ ],
+ "categories": [
+  {
+   "name": "Cash Shop (Permanent)",
+   "count": 12
+  },
+  {
+   "name": "Cash Shop (Limited)",
+   "count": 17
+  },
+  {
+   "name": "Grand / Anime",
+   "count": 32
+  },
+  {
+   "name": "Black Market",
+   "count": 6
+  },
+  {
+   "name": "Guild Battlepass",
+   "count": 32
+  },
+  {
+   "name": "Guild Season",
+   "count": 4
+  },
+  {
+   "name": "Spring / Easter",
+   "count": 33
+  },
+  {
+   "name": "Summer",
+   "count": 21
+  },
+  {
+   "name": "Halloween",
+   "count": 27
+  },
+  {
+   "name": "Holiday",
+   "count": 53
+  },
+  {
+   "name": "Valentines",
+   "count": 24
+  },
+  {
+   "name": "Superhero / Galactic",
+   "count": 13
+  },
+  {
+   "name": "Admin Abuse (AA)",
+   "count": 4
+  },
+  {
+   "name": "Merch Shop",
+   "count": 6
+  },
+  {
+   "name": "Special",
+   "count": 8
+  },
+  {
+   "name": "Uncatalogued",
+   "count": 4
+  }
+ ],
+ "highlights": {
+  "most_mentioned_mount": {
+   "object_name": "Trident",
+   "value": "150m",
+   "n_values": 285
+  },
+  "most_valued_mount": {
+   "object_name": "Angel Wings",
+   "value": "2b",
+   "n_values": 307
+  },
+  "most_dominant_pair": {
+   "object_name": "Undead Vane",
+   "value": "1b",
+   "count": 105
+  },
+  "most_frequent_value": {
+   "value": "1b",
+   "count": 630
+  },
+  "highest_median": {
+   "object_name": "Dark Sky Bison",
+   "value": "10b",
+   "n_values": 2
+  },
+  "lowest_median": {
+   "object_name": "Pumpkin Carriage",
+   "value": "100k",
+   "n_values": 1
+  },
+  "widest_range": {
+   "object_name": "Shadow Rhea",
+   "max_value": "100b"
+  },
+  "latest_observation": {
+   "object_name": "Reindeer",
+   "value": "35m",
+   "date": "2026-09-29 23:09:03"
+  },
+  "oldest_observation": {
+   "object_name": "Anti Cupid",
+   "value": "50m",
+   "date": "2026-04-26 07:06:09"
+  }
+ }
+}
