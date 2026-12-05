@@ -216,6 +216,26 @@ const en = {
     mount: "mount",
     mounts: "mounts",
   },
+  chat: {
+    open: "Ask AI",
+    title: "DomoApp AI",
+    subtitle: "Mount values & trade checks",
+    close: "Close chat",
+    newChat: "New chat",
+    welcomeTitle: "Ask about any mount",
+    welcomeBody:
+      "I can compare dominant values, medians, and trends, and tell you whether a trade looks fair. Mounts and values only.",
+    placeholder: "Ask about a mount or a trade…",
+    send: "Send",
+    thinking: "Reading the dataset…",
+    disclaimer: "Uses the local SVM dataset (Apr–Sep 2026), not live prices.",
+    error: "The assistant is unavailable right now. Please try again.",
+    suggestions: [
+      "Is trading Angel Wings for Undead Vane worth it?",
+      "Compare Trident and Shadow Rhea",
+      "Which mount has the highest median value?",
+    ],
+  },
   footer: {
     tagline: "DomoApp · dominant mount values from the sentiment classification pipeline 2.",
     valueList: "Value list",
@@ -423,6 +443,26 @@ const id: Dictionary = {
     days: "hari",
     mount: "mount",
     mounts: "mount",
+  },
+  chat: {
+    open: "Tanya AI",
+    title: "DomoApp AI",
+    subtitle: "Nilai mount & cek trade",
+    close: "Tutup chat",
+    newChat: "Chat baru",
+    welcomeTitle: "Tanya soal mount apa saja",
+    welcomeBody:
+      "Saya bisa membandingkan nilai dominan, median, dan tren, lalu menilai apakah suatu trade terlihat fair. Hanya soal mount dan nilai.",
+    placeholder: "Tanya soal mount atau trade…",
+    send: "Kirim",
+    thinking: "Membaca dataset…",
+    disclaimer: "Memakai dataset SVM lokal (Apr–Sep 2026), bukan harga live.",
+    error: "Asisten sedang tidak tersedia. Coba lagi.",
+    suggestions: [
+      "Apakah tukar Angel Wings dengan Undead Vane worth it?",
+      "Bandingkan Trident dan Shadow Rhea",
+      "Mount mana yang median nilainya paling tinggi?",
+    ],
   },
   footer: {
     tagline: "DomoApp · daftar nilai dominan mount dari pipeline 2 klasifikasi sentimen.",

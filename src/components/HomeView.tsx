@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 
 import { LanguageToggle } from "@/components/LanguageToggle";
+import { MountChat, OPEN_CHAT_EVENT } from "@/components/MountChat";
 import { ValueExplorer } from "@/components/ValueExplorer";
 import {
   ChatIcon,
@@ -82,6 +83,7 @@ export function HomeView() {
   const { totals, model, highlights } = summary;
   const relevantShare = (totals.relevant / totals.messages) * 100;
   const accuracy = formatPct(model.testAccuracy * 100, 1, false, locale);
+  const openChat = () => window.dispatchEvent(new Event(OPEN_CHAT_EVENT));
 
   return (
     <>
@@ -169,6 +171,14 @@ export function HomeView() {
                   <InfoIcon className="h-3.5 w-3.5" />
                   {t.hero.how}
                 </a>
+                <button
+                  type="button"
+                  onClick={openChat}
+                  className="inline-flex h-10 items-center gap-2 rounded-full border border-amber-300/30 bg-amber-300/10 px-5 text-xs font-semibold text-amber-100 backdrop-blur transition hover:border-amber-300/50 hover:bg-amber-300/15"
+                >
+                  <SparklesIcon className="h-3.5 w-3.5" />
+                  {t.chat.open}
+                </button>
               </div>
             </div>
 
@@ -383,6 +393,13 @@ export function HomeView() {
             <a href="#metodologi" className="transition hover:text-slate-300">
               {t.footer.methodology}
             </a>
+            <button
+              type="button"
+              onClick={openChat}
+              className="inline-flex items-center gap-1 transition hover:text-slate-300"
+            >
+              {t.chat.open} <SparklesIcon className="h-3 w-3" />
+            </button>
             <a
               href={SHEET_URL}
               target="_blank"
@@ -394,6 +411,8 @@ export function HomeView() {
           </div>
         </div>
       </footer>
+
+      <MountChat />
     </>
   );
 }
