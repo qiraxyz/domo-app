@@ -26,7 +26,7 @@ export function MountCard({ mount, onSelect }: MountCardProps) {
       type="button"
       onClick={() => onSelect(mount)}
       aria-label={interpolate(t.card.viewDetails, { name: mount.name })}
-      className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0a1120]/80 text-left transition duration-300 hover:-translate-y-1 hover:border-amber-300/30 hover:shadow-[0_22px_60px_-24px_rgba(246,196,83,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300/60"
+      className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0a1120]/80 text-left transition duration-300 hover:border-amber-300/30 hover:shadow-[0_22px_60px_-24px_rgba(246,196,83,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300/60"
     >
       <div className="card-sheen relative aspect-[5/4] overflow-hidden border-b border-white/[0.06]">
         <div className={cn("absolute inset-0 bg-gradient-to-b via-transparent to-transparent opacity-80", meta.soft)} />
